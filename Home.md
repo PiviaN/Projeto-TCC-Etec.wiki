@@ -1,6 +1,1 @@
-Como rodar: 
-
-1 - Baixar e instalar o WAMP Server
-2 - Colocar a pasta que será baixada na pasta WWW do Wamp 
-3 - Dar Run no banco de dados dentro da pasta do Projeto
-4 - Acessar o WAMP no navegador, pela porta que você o definiu. (Exemplo: http://localhost/TCC-Etec-master/)
+A ideia do TCC é um site no qual você irá ou procurar técnicos de informática para realizarem um serviço para você no local onde você precisa ou você se cadastrar como um para realizar serviços de Freelance para os clientes cadastrados na página.
